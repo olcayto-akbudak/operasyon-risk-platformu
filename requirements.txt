@@ -1,0 +1,20 @@
+# Python 3.11+ (3.13 ile test edildi)
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+fastapi==0.159.1
+uvicorn[standard]==0.55.0
+python-multipart==0.0.34
+pydantic==2.14.4
+SQLAlchemy==2.1.9
+streamlit==1.68.0
+plotly==7.2.0
+openpyxl==3.1.5
+requests==2.34.2
+joblib==1.6.0
+kagglehub==1.0.3
+# geliştirme / test
+pytest==9.2.0
+httpx==0.29.0
