@@ -189,3 +189,20 @@ Model, API, arayüz, simülasyon ve öneri motoru değişmeden çalışır.
   öneriler modelin gördüğü ilişkiye dayanır; uygulamadan önce süreç sahibi değerlendirmelidir.
 - **Güvenlik prototip seviyesindedir:** API anahtarı + müşteri bazlı klasör izolasyonu var; üretim için
   HTTPS, anahtar rotasyonu, hız sınırı, şifreli depolama, yedekleme gerekir (bkz. MIMARI.md).
+
+---
+
+## Lisans
+
+Telif © 2026 olcayto-akbudak
+
+Bu proje [GNU Affero Genel Kamu Lisansı v3.0 (AGPL-3.0)](LICENSE) ile lisanslanmıştır.
+
+- Kodu kullanabilir, inceleyebilir, değiştirebilir ve dağıtabilirsiniz.
+- Değiştirilmiş bir sürümü **ağ üzerinden hizmet olarak (SaaS) sunarsanız**, o sürümün kaynak kodunu
+  kullanıcılarınıza aynı lisansla açmak zorundasınız.
+- AGPL koşullarına uymadan kapalı kaynak/ticari kullanım isteyenler için ayrı ticari lisans
+  telif sahibinden talep edilebilir.
+
+Kaggle veri setleri bu lisansın kapsamında değildir; her birinin kendi lisansı geçerlidir
+(bkz. [docs/VERI_KAYNAKLARI.md](docs/VERI_KAYNAKLARI.md)).
